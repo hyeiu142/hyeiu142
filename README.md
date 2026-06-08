@@ -13,7 +13,6 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hyeiu142&label=Profile%20views&color=00c9ff&style=flat" alt="profile views" />
   <img src="https://img.shields.io/badge/Focus-AI%2FML%20Engineering-00C9FF?style=flat" />
   <img src="https://img.shields.io/badge/University-HCMUS-92FE9D?style=flat" />
   <img src="https://img.shields.io/badge/Location-Ho%20Chi%20Minh%20City-blue?style=flat" />
