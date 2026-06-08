@@ -5,7 +5,7 @@
 <h2 align="center">Hi 👋, I'm Hong Yen Nguyen</h2>
 
 <h3 align="center">
-  Data Science Student at HCMUS • AI/ML Engineer • Applied AI Builder
+  AI/ML Engineer • Applied AI Builder
 </h3>
 
 <p align="center">
